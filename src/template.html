@@ -3,23 +3,55 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Template</title>
+    <title>MI Okoro | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
   </head>
   <body>
+    <!-- Animated Background Elements -->
+    <div class="bg-animation bg-animation-1"></div>
+    <div class="bg-animation bg-animation-2"></div>
+    <div class="bg-animation bg-animation-3"></div>
+
+    <!-- Header & Navigation -->
     <header>
-      <div class="logo"></div>
-      <nav>
-        <button id="home-btn">Home</button>
-        <button id="about-btn">About</button>
-        <button id="contact-btn">Contact</button>
-      </nav>
+      <div class="container nav-container">
+        <a href="#" class="logo">MI<span>.</span>Okoro</a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="hamburger">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
     </header>
-    <div id="content"></div>
+    <main id="container">
+      <!-- Hero Section -->
+    </main>
+    <!-- Footer -->
     <footer>
-      <p>
-        design & code by:
-        <a href="https://okoro91.github.io/portfolio/">mi okoro</a>
-      </p>
+      <div class="container">
+        <p>
+          &copy; <span id="currentYear"></span> MI Okoro. All rights reserved.
+        </p>
+        <p>Designed and developed with ❤️</p>
+      </div>
     </footer>
   </body>
 </html>
