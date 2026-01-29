@@ -3,7 +3,6 @@ import "./style.css";
 
 page();
 
-// Mobile navigation toggle
 const hamburger = document.querySelector(".hamburger");
 const navLinks = document.querySelector(".nav-links");
 
@@ -14,7 +13,6 @@ hamburger.addEventListener("click", () => {
     : '<i class="fas fa-bars"></i>';
 });
 
-// Close mobile menu when clicking a link
 document.querySelectorAll(".nav-links a").forEach((link) => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
@@ -22,10 +20,8 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
   });
 });
 
-// Set current year in footer
 document.getElementById("currentYear").textContent = new Date().getFullYear();
 
-// Smooth scrolling for anchor links
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener("click", function (e) {
     e.preventDefault();
@@ -43,7 +39,6 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   });
 });
 
-// Add scroll animation to elements
 const observerOptions = {
   root: null,
   rootMargin: "0px",
@@ -58,14 +53,12 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, observerOptions);
 
-// Observe elements for animation
 document
   .querySelectorAll(".project-card, .about-text p, .contact-item")
   .forEach((el) => {
     observer.observe(el);
   });
 
-// Add floating effect to project cards on mouse move
 document.querySelectorAll(".project-card").forEach((card) => {
   card.addEventListener("mousemove", (e) => {
     const cardRect = card.getBoundingClientRect();

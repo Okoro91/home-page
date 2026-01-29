@@ -4,5 +4,6 @@
   "eslint.validate": ["javascript"],
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit"
-  }
+  },
+  "liveServer.settings.port": 5501
 }
